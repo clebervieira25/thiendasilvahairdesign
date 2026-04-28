@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Thienda Silva - Salão de Beleza de Luxo. Especialista em cortes, pinturas, mechas e alisamentos.">
+    <title>Thienda Silva | Luxury Beauty Studio</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg-luxury"></div>
+<div class="particles" id="particles"></div>
+
+<!-- Navegação -->
+<nav>
+    <div class="logo">✦ THIENDA SILVA HAIR DESIGN ✦</div>
+    <div class="nav-links">
+        <a href="#home">INÍCIO</a>
+        <a href="#portfolio">TRABALHOS</a>
+        <a href="#contato">CONTATO</a>
+    </div>
+    <div class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero-split">
+    <div class="hero-photo" data-aos="fade-right">
+        <div class="image-frame">
+            <img src="assets/imagem1.png" alt="Thienda Silva">
+        </div>
+    </div>
+    <div class="hero-bio" data-aos="fade-left">
+        <div class="bio-content">
+            <div class="badge">✦ ARTISTA DE CABELOS E COLORISTA ✦</div>
+            <h1>Thienda Silva</h1>
+            <div class="title-highlight">BELEZA QUE TRANSFORMA</div>
+            <p class="bio-text">
+                Com mais de 8 anos de experiência em salões de luxo, Thienda Silva é especialista em transformações capilares 
+                que unem técnica, arte e sofisticação. Seu trabalho já foi destaque em editoriais de moda e passarelas.
+            </p>
+            <p class="signature">"Beleza é autenticidade com brilho"</p>
+            <div class="social-luxury">
+                <a href="https://wa.me/5511999999999" target="_blank" class="btn-whats" data-social="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://instagram.com/thiendasilva" target="_blank" class="btn-insta" data-social="instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="mailto:contato@thiendasilva.com" class="btn-email" data-social="email"><i class="fas fa-envelope"></i> E-mail</a>
+                <a href="https://facebook.com/thiendasilva" target="_blank" class="btn-face" data-social="facebook"><i class="fab fa-facebook"></i> Facebook</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portfólio -->
+<section id="portfolio" class="portfolio-section">
+    <div class="section-header">
+        <div class="section-subtitle">✦ TRANSFORMAÇÕES ✦</div>
+        <h2>Antes & Depois</h2>
+    </div>
+
+    <div class="tabs-glam">
+        <button class="tab-glam-btn active" data-glamtab="cortes"><i class="fas fa-cut"></i> CORTES</button>
+        <button class="tab-glam-btn" data-glamtab="pinturas"><i class="fas fa-palette"></i> PINTURAS</button>
+        <button class="tab-glam-btn" data-glamtab="mechas"><i class="fas fa-star"></i> MECHAS</button>
+        <button class="tab-glam-btn" data-glamtab="alisamento"><i class="fas fa-feather-alt"></i> ALISAMENTO</button>
+    </div>
+
+    <div id="cortes" class="tab-glam-content active-tab">
+        <div class="portfolio-grid-lux">
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/imagem4antes.PNG" alt="antes">
+                    <img src="assets/imagem4depois.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Long Bob Diamante</h3>
+                    <p>Textura e movimento premium</p>
+                    <span class="service-price">R$ 180,00</span>
+                </div>
+            </div>
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/imagemantes2.PNG" alt="antes">
+                    <img src="assets/imagem2depois.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Camadas Luxo</h3>
+                    <p>Volume e leveza absoluta</p>
+                    <span class="service-price">R$ 200,00</span>
+                </div>
+            </div>
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/1.PNG" alt="antes">
+                    <img src="assets/11.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Pixie Glam</h3>
+                    <p>Atitude e sofisticação</p>
+                    <span class="service-price">R$ 160,00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="pinturas" class="tab-glam-content">
+        <div class="portfolio-grid-lux">
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/2.PNG" alt="antes">
+                    <img src="assets/22.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Ruivo Cobre Gold</h3>
+                    <p>Tom vibrante e luminoso</p>
+                    <span class="service-price">R$ 350,00</span>
+                </div>
+            </div>
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/3.PNG" alt="antes">
+                    <img src="assets/33.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Loiro Platinum</h3>
+                    <p>Brilho espelhado</p>
+                    <span class="service-price">R$ 450,00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="mechas" class="tab-glam-content">
+        <div class="portfolio-grid-lux">
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/4.PNG" alt="antes">
+                    <img src="assets/44.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Californianas Gold</h3>
+                    <p>Sunkissed effect premium</p>
+                    <span class="service-price">R$ 380,00</span>
+                </div>
+            </div>
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/5.PNG" alt="antes">
+                    <img src="assets/55.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>BabyLights Diamond</h3>
+                    <p>Luzes naturais e refinadas</p>
+                    <span class="service-price">R$ 420,00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="alisamento" class="tab-glam-content">
+        <div class="portfolio-grid-lux">
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/6.PNG" alt="antes">
+                    <img src="assets/66.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Escova Definitiva</h3>
+                    <p>Fios sedosos e brilho</p>
+                    <span class="service-price">R$ 250,00</span>
+                </div>
+            </div>
+            <div class="card-lux">
+                <div class="before-after-lux">
+                    <img src="assets/7.PNG" alt="antes">
+                    <img src="assets/77.PNG" alt="depois">
+                </div>
+                <div class="card-lux-info">
+                    <h3>Alisamento Japonês</h3>
+                    <p>Perfeição e movimento</p>
+                    <span class="service-price">R$ 500,00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-luxury">
+    <a href="https://wa.me/5511999999999?text=Olá%20Thienda,%20quero%20agendar!" target="_blank" class="btn-cta-gold" id="btnAgendar">
+        <i class="fab fa-whatsapp fa-2x"></i> AGENDAR EXPERIÊNCIA
+    </a>
+    <p class="cta-small">✦ RESERVE SEU HORÁRIO ✦</p>
+    <div class="working-hours">
+        <i class="far fa-clock"></i> Segunda a Sábado: 09h - 20h | Domingos: 10h - 16h
+    </div>
+</div>
+
+<!-- Footer -->
+<footer id="contato">
+    <div class="footer-content">
+        <div class="footer-info">
+            <h4>Thienda Silva hair design</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo, SP</p>
+            <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+            <p><i class="far fa-envelope"></i> contato@thiendasilva.com</p>
+        </div>
+        <div class="social-links">
+            <a href="https://wa.me/5511999999999" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://instagram.com/thiendasilva" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:contato@thiendasilva.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://facebook.com/thiendasilva" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 Thienda Silva Luxury hair design</p>
+        <p class="developer">Desenvolvido por <strong>Cleber Vieira</strong> </p>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

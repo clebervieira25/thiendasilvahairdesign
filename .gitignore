@@ -1,0 +1,15 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos do VS Code
+.vscode/
+*.code-workspace
+
+# Arquivos temporários
+*.log
+*.tmp
+*.cache
+
+# Dependências (se tiver alguma)
+node_modules/
